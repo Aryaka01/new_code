@@ -1,0 +1,7 @@
+node_modules/ 
+build/
+build-db-sync-check/
+build-db-sync-check-2/
+__pycache__/
+.env
+*.log
